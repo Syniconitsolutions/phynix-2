@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Contact | Phynix Export</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+/* HERO */
+.contact-hero{
+background: linear-gradient(135deg,#f5f7fa,#e4ecf7);
+padding:80px 20px;
+text-align:center;
+}
+
+/* CONTACT INFO */
+.contact-section{
+background: linear-gradient(135deg,#ffffff,#f3f6fb);
+padding:70px 20px;
+}
+
+.contact-section .product{
+background:white;
+border-radius:15px;
+padding:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.contact-section .product:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.contact-section h3{
+color:#ff6a00;
+}
+
+/* FORM */
+.contact-form-section{
+background:linear-gradient(135deg,#fff3e6,#ffe0c2);
+padding:80px 20px;
+}
+
+.contact-form{
+background:white;
+padding:40px;
+border-radius:15px;
+width:450px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.contact-form button{
+background:#ff6a00;
+color:white;
+padding:12px;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.contact-form button:hover{
+background:#e65c00;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.contact-form{
+width:100%;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="photos/logo1.jpg.jpeg">
+<span>PHYNIX EXPORT</span>
+</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<nav id="navMenu">
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="products.html">Products</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+<section class="contact-hero">
+
+<h1 style="font-size:38px;margin-bottom:20px;">Contact Us</h1>
+
+<p style="max-width:750px;margin:auto;font-size:18px;line-height:1.7;">
+Get in touch with Phynix Export for product inquiries,
+business partnerships and international trade opportunities.
+</p>
+
+</section>
+
+<!-- CONTACT INFO -->
+<section class="contact-section">
+
+<h2 class="section-title">Contact Information</h2>
+
+<div class="product-list contact-grid">
+
+<div class="product">
+<h3>📍 Address</h3>
+<p>
+New Chandgaon, Usthal<br>
+Dumala, Ahilyanagar<br>
+Maharashtra, 414609<br>
+India
+</p>
+</div>
+
+<div class="product">
+<h3>📞 Phone</h3>
+<p>+91 73852 85246</p>
+</div>
+
+<div class="product">
+<h3>📧 Email</h3>
+<p>phynixexport@gmail.com</p>
+</div>
+
+
+</div>
+
+</section>
+
+<section class="contact-form-section">
+
+<h2 class="section-title">Send Inquiry</h2>
+
+<div style="display:flex;justify-content:center;">
+
+<form action="https://formsubmit.co/phynixexport@gmail.com" method="POST" class="contact-form">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email">
+
+<input type="text" name="phone" placeholder="Phone Number">
+
+<textarea name="message" placeholder="Your Inquiry"></textarea>
+
+<button type="submit">Send Inquiry</button>
+
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://yourwebsite.com/thankyou.html">
+
+</form>
+
+</div>
+
+</section>
+<!-- CTA -->
+<section style="background:#f5f5f5;text-align:center;padding:70px 20px;">
+
+<h2 style="margin-bottom:20px;">Let’s Start Business Together</h2>
+
+<p style="max-width:700px;margin:auto;margin-bottom:30px;line-height:1.8;">
+Looking for reliable suppliers of cotton bags or dried fruits?
+Contact Phynix Export today for global business opportunities.
+</p>
+
+<a href="https://wa.me/917385285246" class="btn">WhatsApp Us</a>
+
+</section>  
+
+<footer>
+
+<div class="footer-container">
+
+<div>
+    <!-- Clickable Logo -->
+    <a href="index.html">
+        <img src="photos/logo1.jpg.jpeg" alt="Phynix Export Logo" class="footer-logo">
+    </a>
+
+    <h3>Phynix Export</h3>
+       <p>Premium Cotton Bags & Dried Fruits export <br>company based in Maharashtra, India. <br>Serving global markets with quality and trust.</p>
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>📞 +91 73852 85246</p>
+<p>📧 phynixexport@gmail.com</p>
+<p>📍New Chandgaon,Newasa Road,Usthal Dumala<br>
+     District: Ahilyanagar,Maharashtra, 414609<br>
+     India
+</p>
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<p><a href="index.html">Home</a></p>
+<p><a href="products.html">Products</a></p>
+<p><a href="gallery.html">Gallery</a></p>
+<p><a href="contact.html">Contact</a></p>
+
+</div>
+<div>
+      <h4>Products</h4>
+      <p> <a href="products.html">Cotton Bags</a></p>
+      <p><a href="products.html">Tote Bags</a></p>
+      <p><a href="products.html">Shopping Bags</a></p>
+      <p><a href="products.html">Dry Fruits</a></p>
+    </div>
+
+</div>
+</div>
+
+<p style="text-align:center;margin-top:20px;">© 2026 Phynix Export</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917385285246">💬</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
